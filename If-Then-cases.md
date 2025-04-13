@@ -1,5 +1,8 @@
 There are many cases which is possible to chekc in an if instruction.
 
+If-Then instruction is used in ForEachRow instruction. It is applied on each row on the scanned Excel datatable.
+
+An Excel datatable take place in a sheet. It has header which is the first row, just below are data rows.
 
 # If cases
 
