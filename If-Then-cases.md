@@ -1,10 +1,8 @@
-# If-Then cases
-
 There are many other possible cases.
 
 It's possible to check the value of a cell for type: int, double, dateTime, DateOnly and TimeOnly.
 
-## If cases
+# If cases
 
 If cell value of the column D is greater than 50.
 
