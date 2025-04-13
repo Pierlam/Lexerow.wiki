@@ -14,11 +14,11 @@ Greater Than: >
 
 Less Than: <
 
-GreaterOrEqual:  >=
+Greater Or Equal Than:  >=
 
-LessOrEqual Than: <=
+Less Or Equal Than: <=
 
-Different:  !=  
+Different Than:  !=  
 
 -If cell value of column B is null:
 
