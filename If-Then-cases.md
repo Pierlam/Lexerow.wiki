@@ -8,6 +8,18 @@ An Excel datatable take place in a sheet. It has header which is the first row, 
 
 It's possible to check the value of a cell for type: isNull, int, double, dateTime, DateOnly and TimeOnly.
 
+Several comparison operator are available:
+
+Greater Than: >
+
+Less Than: <
+
+GreaterOrEqual:  >=
+
+LessOrEqual Than: <=
+
+Different:  !=  
+
 -If cell value of column B is null:
 
 ```
@@ -47,5 +59,8 @@ InstrCompColCellVal instrCompIf = core.Builder.CreateInstrCompCellVal(2, ValComp
 
 The general use of the then instruction is to set a value to a cell if the if comparison instruction is true.
 
+You can put one or more Set Cell Value instruction in the Then part. 
+
+Many type to set are available: Null, Int, Double, DateTime, DateOnly and also TimeOnly.
 
 
