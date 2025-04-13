@@ -20,7 +20,7 @@ In column B, some cells are empty, and it's a problem to do calculation. It woul
     <img src="https://github.com/Pierlam/Lexerow/blob/main/0-Docs/Readmemd/datarow_cells_empty_2025-04-13.jpg" alt="Some cells are empty">
 </p>
 
-So to put the value 0 in each empty cell in column B, Lexerow will help you to do that easily.
+So to put the value 0 in each empty cell in column B, Lexerow will help you to do that easily with some lines of code.
 
 <p align="center">
     <img src="https://github.com/Pierlam/Lexerow/blob/main/0-Docs/Readmemd/datarow_cells_set_zero_2025-04-13.jpg" alt="Cells have now values">
