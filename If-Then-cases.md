@@ -4,7 +4,7 @@ If-Then instruction is used in ForEachRow instruction. It is applied on each row
 
 An Excel datatable take place in a sheet. It has header which is the first row, just below are data rows.
 
-# If cases
+# If comparison cases
 
 It's possible to check the value of a cell for type: isNull, int, double, dateTime, DateOnly and TimeOnly.
 
@@ -42,4 +42,10 @@ InstrCompColCellVal instrCompIf = core.Builder.CreateInstrCompCellVal(3, ValComp
 // If C.Cell < 10:20:30
 InstrCompColCellVal instrCompIf = core.Builder.CreateInstrCompCellVal(2, ValCompOperator.LessThan, new TimeOnly(10,20,30));
 ```
+
+# Then instructions cases
+
+The general use of the then instruction is to set a value to a cell if the if comparison instruction is true.
+
+
 
