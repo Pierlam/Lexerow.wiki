@@ -7,41 +7,36 @@ It's possible to check the value of a cell for type: isNull, int, double, dateTi
 
 -If cell value of column B is null:
 
-If B.Cell=Null
-
 ```
+// If B.Cell=Null
 InstrCompColCellValIsNull instrCompIf = core.Builder.CreateInstrCompCellValIsNull(1);
 ```
 
 -If cell value of column B is not null:
 
-If B.Cell != Null
-
 ```
+// If B.Cell != Null
 InstrCompColCellValIsNull instrCompIf = core.Builder.CreateInstrCompCellValIsNotNull(1);
 ```
 
 -If cell value of column D is greater than 50:
 
-If D.Cell>50
-
 ```
+// If D.Cell>50
 InstrCompColCellVal instrCompIf = core.Builder.CreateInstrCompCellVal(3, ValCompOperator.GreaterThan, 50);
 ```
 
 -If cell date only of column D is less than 01/02/2020:
 
-If D.Cell < 01/02/2020
-
 ```
+// If D.Cell < 01/02/2020
 InstrCompColCellVal instrCompIf = core.Builder.CreateInstrCompCellVal(3, ValCompOperator.LesserThan, new DateOnly(2020, 02, 01));
 ```
 
 -If cell time Only of column C is less than 10h 20min 30sec:
 
-If C.Cell < 10:20:30
-
 ```
+// If C.Cell < 10:20:30
 InstrCompColCellVal instrCompIf = core.Builder.CreateInstrCompCellVal(2, ValCompOperator.LessThan, new TimeOnly(10,20,30));
 ```
 
