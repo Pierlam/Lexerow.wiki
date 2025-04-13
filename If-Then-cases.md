@@ -1,10 +1,27 @@
-There are many other possible cases.
+There are many cases which is possible to chekc in an if instruction.
 
-It's possible to check the value of a cell for type: int, double, dateTime, DateOnly and TimeOnly.
 
 # If cases
 
-If cell value of the column D is greater than 50.
+It's possible to check the value of a cell for type: isNull, int, double, dateTime, DateOnly and TimeOnly.
+
+-If cell value of column B is null:
+
+If B.Cell=Null
+
+```
+InstrCompColCellValIsNull instrCompIf = core.Builder.CreateInstrCompCellValIsNull(1);
+```
+
+-If cell value of column B is not null:
+
+If B.Cell != Null
+
+```
+InstrCompColCellValIsNull instrCompIf = core.Builder.CreateInstrCompCellValIsNotNull(1);
+```
+
+-If cell value of column D is greater than 50:
 
 If D.Cell>50
 
@@ -12,8 +29,7 @@ If D.Cell>50
 InstrCompColCellVal instrCompIf = core.Builder.CreateInstrCompCellVal(3, ValCompOperator.GreaterThan, 50);
 ```
 
-
-If cell date only of the column D is smaller than 01/02/2020.
+-If cell date only of column D is less than 01/02/2020:
 
 If D.Cell < 01/02/2020
 
@@ -21,5 +37,11 @@ If D.Cell < 01/02/2020
 InstrCompColCellVal instrCompIf = core.Builder.CreateInstrCompCellVal(3, ValCompOperator.LesserThan, new DateOnly(2020, 02, 01));
 ```
 
+-If cell time Only of column C is less than 10h 20min 30sec:
 
+If C.Cell < 10:20:30
+
+```
+InstrCompColCellVal instrCompIf = core.Builder.CreateInstrCompCellVal(2, ValCompOperator.LessThan, new TimeOnly(10,20,30));
+```
 
