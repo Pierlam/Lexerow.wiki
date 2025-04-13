@@ -30,7 +30,7 @@ InstrCompColCellVal instrCompIf = core.Builder.CreateInstrCompCellVal(3, ValComp
 
 ```
 // If D.Cell < 01/02/2020
-InstrCompColCellVal instrCompIf = core.Builder.CreateInstrCompCellVal(3, ValCompOperator.LesserThan, new DateOnly(2020, 02, 01));
+InstrCompColCellVal instrCompIf = core.Builder.CreateInstrCompCellVal(3, ValCompOperator.LessThan, new DateOnly(2020, 02, 01));
 ```
 
 -If cell time Only of column C is less than 10h 20min 30sec:
