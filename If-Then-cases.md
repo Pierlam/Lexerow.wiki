@@ -53,6 +53,16 @@ InstrCompColCellVal instrCompIf = core.Builder.CreateInstrCompCellVal(3, ValComp
 InstrCompColCellVal instrCompIf = core.Builder.CreateInstrCompCellVal(2, ValCompOperator.LessThan, new TimeOnly(10,20,30));
 ```
 
+-If <condition1> And <Condition2> And ... 
+
+It's possible to have several And condition.
+
+```
+// If A.Cell > 10 And A.Cell < 20 And B.Cell > 30
+TODO:
+```
+
+
 # Then instructions cases
 
 The general use of the then instruction is to set a value to a cell if the if comparison instruction is true.
