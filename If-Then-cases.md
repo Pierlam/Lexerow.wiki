@@ -10,15 +10,13 @@ It's possible to check the value of a cell for type: isNull, int, double, dateTi
 
 Several comparison operator are available:
 
+```
 Greater Than: >
-
-Less Than: <
-
+Less Than:    <
 Greater Or Equal Than:  >=
-
-Less Or Equal Than: <=
-
-Different Than:  !=  
+Less Or Equal Than:     <=
+Different Than:         !=  
+```
 
 -If cell value of column B is null:
 
