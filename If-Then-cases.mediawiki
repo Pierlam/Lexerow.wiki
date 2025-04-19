@@ -85,40 +85,59 @@ You can put one or more Set Cell Value instruction in the Then part.
 
 Many type to set are available: Null, Int, Double, DateTime, DateOnly and also TimeOnly.
 
+-Set a null value to an Excel cell, will remove the cell:
+
 ```
-Set a null value to an Excel cell, will remove the cell:
 //--Create: B.Cell= null
 InstrSetCellNull instrSetValThen = core.Builder.CreateInstrSetCellNull(1);
 ```
 
-```
-Put a blank into an Excel cell, will clean the value but not the style (border, color,...):
-        //--Create: B.Cell= blank
-        InstrSetCellValueBlank instrSetValThen = core.Builder.CreateInstrSetCellValueBlank(1);
-```
+-Put a blank into an Excel cell, will clean the value but not the style (border, color,...):
 
 ```
-Set an integer value to an Excel Cell:
+//--Create: B.Cell= blank
+InstrSetCellValueBlank instrSetValThen = core.Builder.CreateInstrSetCellValueBlank(1);
+```
+
+-Set an integer value to an Excel Cell:
+
+```
 //--B.Cell= 12
 InstrSetCellVal instrSetValThen = core.Builder.CreateInstrSetCellVal(1, 12);
 ```
 
+-Set a string value to an Excel Cell:
+
 ```
-Set a string value to an Excel Cell:
 //--B.Cell= "Hello"
 InstrSetCellVal instrSetValThen = core.Builder.CreateInstrSetCellVal(1, "Hello");
 ```
 
+-Set a double value to an Excel Cell:
+
 ```
-Set a double value to an Excel Cell:
 //--B.Cell= 12.34
 InstrSetCellVal instrSetValThen = core.Builder.CreateInstrSetCellVal(1, 12.34);
 ```
 
+-Set a DateTime value to an Excel Cell:
+
 ```
-Set a DatTime value to an Excel Cell:
-//--B.Cell= 11/02/2025
-InstrSetCellVal instrSetValThen = core.Builder.CreateInstrSetCellVal(1, "Hello");
+//--Create: D.Cell= 01/02/2020 09:27:59
+InstrSetCellVal instrSetValThen = core.Builder.CreateInstrSetCellVal(3, new DateTime(2020, 02, 01,9,27,59));
 ```
 
+-Set a TimeOnly value to an Excel Cell:
+
+```
+//--Set: C.Cell= 10:20:30
+InstrSetCellVal instrSetValThen = core.Builder.CreateInstrSetCellVal(2, new TimeOnly(10,20,30));
+```
+
+-Set a DateOnly value to an Excel Cell:
+
+```
+//--Set: D.Cell= 01/02/2020
+InstrSetCellVal instrSetValThen = core.Builder.CreateInstrSetCellVal(3, new DateOnly(2020, 02, 01));
+```
 
