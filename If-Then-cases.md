@@ -53,6 +53,15 @@ InstrCompColCellVal instrCompIf = core.Builder.CreateInstrCompCellVal(3, ValComp
 InstrCompColCellVal instrCompIf = core.Builder.CreateInstrCompCellVal(2, ValCompOperator.LessThan, new TimeOnly(10,20,30));
 ```
 
+-If cell value is in the list of items:
+
+```
+// If A.Cell In [ "y", "yes", "ok" ] Then A.Cell= "X"
+List<string> listVal = ["y", "yes", "ok"];
+core.Builder.CreateInstrCompCellInItems(0, listVal, true, out InstrCompColCellInStringItems instrCompIf);
+```
+
+
 -If <condition1> And <Condition2> And ... 
 
 It's possible to have several And condition.
