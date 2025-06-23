@@ -4,7 +4,7 @@ If-Then instruction is used in OnExcel-ForEachRow instruction. It is applied on 
 
 An Excel datatable take place in a sheet. It has header which is the first row, just below are data rows.
 
-# If comparison cases
+# If comparison
 
 It's possible to check the value of a cell for type: isNull, int, double, dateTime, DateOnly and TimeOnly.
 
@@ -86,7 +86,7 @@ Assert.IsTrue(execResult.Result);
 ```
 
 
-# Then instructions cases
+# Then instruction
 
 The general use of the then instruction is to set a value to a cell if the if comparison instruction is true.
 
@@ -149,4 +149,45 @@ InstrSetCellVal instrSetValThen = core.Builder.CreateInstrSetCellVal(2, new Time
 //--Set: D.Cell= 01/02/2020
 InstrSetCellVal instrSetValThen = core.Builder.CreateInstrSetCellVal(3, new DateOnly(2020, 02, 01));
 ```
+
+# One If-Then code sample
+
+```
+LexerowCore core = new LexerowCore();
+
+//--Create: file=OpenExcel(fileName)
+string fileName = @"Input\BasicDataTable.xlsx";
+ExecResult execRes = core.Builder.CreateInstrOpenExcel("file", fileName);
+if(!execRes.Result)
+{
+    Console.WriteLine("=>Error occured!");
+    return;
+}
+
+//--Comp: D.Cell > 50 
+InstrCompColCellVal instrCompIf = core.Builder.CreateInstrCompCellVal(3, ValCompOperator.GreaterThan, 50);
+
+//--Set: D.Cell= 12
+InstrSetCellVal instrSetValThen = core.Builder.CreateInstrSetCellVal(3, 12);
+
+//--If D.Cell > 50 Then D.Cell= 12
+ InstrIfColThen instrIfColThen;
+execRes = core.Builder.CreateInstrIfColThen(instrCompIf, instrSetValThen, out instrIfColThen);
+
+//--Create: OnExcel ForEach Row
+execRes = core.Builder.CreateInstrOnExcelForEachRowIfThen("file", 0, 1, instrIfColThen);
+if(!execRes.Result)
+{
+     Console.WriteLine("ERR, Unable to create the instrForIfThen!");
+      return;
+}
+
+//--Execute all saved instruction
+execRes = core.Exec.Execute();
+
+if (execRes.Result)
+    Console.WriteLine("Finished with success.");
+else Console.WriteLine("Finished with error!");
+```
+
 
