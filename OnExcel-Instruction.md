@@ -11,6 +11,7 @@ The first row is considered to be the header of the datatable, so the first data
 In the instruction ForEachRow you can add If-Then instruction to check and modify values as expected.
 
 ```
+# basic script to replace A.Cell value whiche are over 10 by the value 10
 OnExcel "mydata.xlsx"
   ForEachRow
     If A.Cell > 10 Then A.Cell= 10
