@@ -15,7 +15,7 @@ Greater Than: >
 Less Than:    <
 Greater Or Equal Than:  >=
 Less Or Equal Than:     <=
-Different Than:         !=  
+Different Than:         <>  
 ```
 
 -If cell value of column B is null:
