@@ -8,7 +8,7 @@ Then the ForEachRow/Next will scan automatically each datarow of the datatable, 
 The first sheet of the Excel file is used by default.
 The first row is considered to be the header of the datatable, so the first datarow to process is the second one, just below the header row.
 
-In the instruction ForEachRow you can add If-Then instruction to modify values as expected.
+In the instruction ForEachRow you can add If-Then instruction to check and modify values as expected.
 
 ```
 OnExcel "mydata.xlsx"
