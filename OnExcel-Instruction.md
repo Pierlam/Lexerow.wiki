@@ -17,11 +17,11 @@ A data table is organized in two part: a header line and below are data rows.
 6  |   5  |  631  |
 ```
 
-In main cases, the header take place in one row: the first one.
+In main cases, the header take place in one row, the first one.
 
 ## Build the script
 
-First you define the Excel file you want to process.
+First you have to define the Excel file you want to process.
 
 The first sheet of the Excel file is used by default.
 
