@@ -136,3 +136,27 @@ OnExcel "data.xlsx"
    Next
 End OnExcel
 ```
+
+```
+# many then instructions
+OnExcel "data.xlsx"
+  ForEachRow
+    If A.Cell <= 10 Then 
+      A.Cell=12.3
+      B.Cell=Blank
+      C.Cell="Y"
+    End If
+  Next
+End OnExcel
+```
+
+```
+# Many ifThen instructions:
+OnExcel "data.xlsx"
+  ForEachRow
+    If A.Cell <= 8 Then A.Cell=12
+    If B.Cell="X" Then B.Cell=Blank
+    If C.Cell=9.55 Then C.Cell=10
+  Next
+End OnExcel
+```
