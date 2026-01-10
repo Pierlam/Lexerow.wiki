@@ -66,6 +66,8 @@ Now let's open your Visual Studio or VSCode. First import the nuget Lexerow pack
 Create a program in C# and use it in this way:
 
 ```
+using Lexerow.Core.System;
+
 // create the core engine
 LexerowCore core = new LexerowCore();
 
