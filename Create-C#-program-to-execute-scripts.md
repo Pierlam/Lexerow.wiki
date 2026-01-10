@@ -39,7 +39,34 @@ Result result= core.LoadExecScript("MyScript", "script.lxrw");
 
 if(!Result.Res)
 {
-  Console.WriteLine("Error code one: "+ result.ListError[0].ErrorCode);
+  Console.WriteLine("Error code one: " + result.ListError[0].ErrorCode);
 }
 ```
+
+# Get insights
+
+It possible to get some information after the executino of a script: 
+
+-How many files processed,
+
+-How many sheet processed,
+
+-How many rows scanned,
+
+-How many If conditions matches.
+
+```
+// load the script, compile it and then execute it
+Result result = core.LoadExecScript("script", scriptfile);
+
+//--display result insights
+Console.WriteLine("Total files: " + result.Insights.FileTotalCount);
+Console.WriteLine("Total Sheets: " + result.Insights.SheetTotalCount);
+Console.WriteLine("Total rows scanned: " + result.Insights.RowTotalCount);
+Console.WriteLine("Total IfCond Matched: " + result.Insights.IfCondMatchTotalCount);
+```
+
+
+
+
 
