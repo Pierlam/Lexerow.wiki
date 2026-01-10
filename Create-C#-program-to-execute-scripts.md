@@ -1,6 +1,6 @@
 # Load and execute a script
 
-Scripts have to saved in basic text file, for example: script.lxrw.
+Scripts have to be saved in basic text file, for example: script.lxrw.
 
 Now let's open your Visual Studio or VSCode. First import the nuget Lexerow package in your solution or project.
 
