@@ -68,17 +68,17 @@ Console.WriteLine("Total IfCond Matched: " + result.Insights.IfCondMatchTotalCou
 
 # Diagnostics
 
-It's possible to activate logs in the console or a text file.
+It's possible to activate logs in the console, in a text file or in a csv file.
 
-log level are:
+log levels are:
 
--Off, no log are sent.
+-Off: no log are sent.
 
--Info,  Generally useful information to log. 
+-Info:  Generally useful information to log. 
 
--Debug,  Information that is diagnostically helpful to people more than just developers (IT, sysadmins, etc.).
+-Debug:  Information that is diagnostically helpful to people more than just developers (IT, sysadmins, etc.).
     
--Trace, Only to "trace" the code and trying to find one part of a function specifically.
+-Trace: Only to "trace" the code and trying to find one part of a function specifically.
 
 ```
 LexerowCore core = new LexerowCore();
