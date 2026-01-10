@@ -74,16 +74,16 @@ log levels are:
 
 -Off: no log are sent.
 
--Info:  Generally useful information to log. 
+-Info:  High level. To log only functionnal information. The default log level.
 
--Debug:  Information that is diagnostically helpful to people more than just developers (IT, sysadmins, etc.).
+-Debug: Information that is diagnostically helpful.
     
 -Trace: Only to "trace" the code and trying to find one part of a function specifically.
 
 ```
 LexerowCore core = new LexerowCore();
 
-// set the log level to trace
+// set the log level to trace here (can be Off, Info or Debug)
 core.Diagnostics.SetLogLevelTrace();
 
 // display log to the console
@@ -95,12 +95,6 @@ core.Diagnostics.SaveLogTxt(".\\Logs\\logs.txt");
 // logs are saved formatted in csv file
 core.Diagnostics.SaveLogCsv(".\\Logs\\logs.csv");
 
-string scriptfile = ".\\Scripts\\test2026.lxrw";
 // load the script, compile it and then execute it
-Result result = core.LoadExecScript("script", scriptfile);
+Result result = core.LoadExecScript("script", "script.lxrw");
 ```
-
-
-
-
-
