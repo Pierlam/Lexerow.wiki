@@ -1,7 +1,7 @@
-## Here some samples of scripts
-
+Here are some samples of script.
 
 ```
+# basic case, check int value, set a new int value
 OnExcel "data.xlsx"
   ForEachRow
    If A.Cell>10 Then A.Cell=10
@@ -10,6 +10,7 @@ End OnExcel
 ```
 
 ```
+# select many excel files
 files= SelectFiles("*.xlsx")
 OnExcel files
   ForEachRow
@@ -17,6 +18,16 @@ OnExcel files
   Next
 End OnExcel
 ```
+
+```
+# check double value
+OnExcel "data.xlsx"
+  ForEachRow
+    If A.Cell > 12.5 Then A.Cell=13.1
+  Next
+End OnExcel
+```
+
 
 ```
 # By default string comparison is case insensitive
@@ -37,3 +48,35 @@ OnExcel "data.xlsx"
   Next
 End OnExcel
 ```
+
+```
+# check date value, set a new date value
+OnExcel "data.xlsx"
+  ForEachRow
+    If A.Cell <= Date(2023,11,14) Then A.Cell=Date(2025,3, 12)
+  Next
+End OnExcel
+```
+
+```
+# check date value, using a variable
+a=Date(2025,12, 30)
+OnExcel "data.xlsx"
+  ForEachRow
+    If A.Cell <= Date(2019,11,14) Then A.Cell=a
+  Next
+End OnExcel
+```
+
+```
+# change the display format of the date of cells modified
+$DateFormat="yyyy-mm-dd"
+
+OnExcel "data.xlsx"
+  ForEachRow
+    If A.Cell <= Date(2019,11,14) Then A.Cell=Date(2025,12, 30)
+  Next
+End OnExcel
+```
+
+
