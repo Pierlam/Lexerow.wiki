@@ -1,4 +1,4 @@
-# Create a C# program
+# Load and execute a script
 
 Scripts have to saved in basic text file, for example: script.lxrw.
 
