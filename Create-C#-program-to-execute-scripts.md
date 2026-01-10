@@ -45,7 +45,7 @@ if(!Result.Res)
 
 # Get insights
 
-It's possible to get some information after the executino of a script: 
+It's possible to get some information after the execution of a script: 
 
 -How many files processed,
 
