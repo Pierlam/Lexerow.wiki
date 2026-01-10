@@ -98,6 +98,18 @@ OnExcel "data.xlsx"
 End OnExcel
 ```
 
+## Then set a date
+
+By default, when a date value is set ina cell, the data format used to display the date is defined in this system var: $DateFormat and contains this format: "yyyy-mm-dd".
+
+But you can change this format by setting a new value at the start of the script.
+
+```
+# for example, set a specific display date format
+$DateFormat="dd/mm/yyyy"
+```
+
+
 
 
 
