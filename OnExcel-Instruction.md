@@ -2,6 +2,23 @@
 
 The instruction OnExcel let you process a datatable in an Excel sheet very easily.
 
+# Data table structure
+
+A data table is organized in two part: a header line and below are data rows.
+
+      A       B
+   +------+-------+
+1  |  Id  | Value |
+2  |   1  |   12  |
+3  |   2  |       | 
+4  |   3  |  234  |
+5  |   4  |       | 
+6  |   5  |  631  |
+
+In main cases, the header take place in one row: the first one.
+
+# How it works
+
 First you define the Excel file you want to process.
 
 Then the ForEachRow/Next will scan automatically each datarow of the datatable, one by one.
