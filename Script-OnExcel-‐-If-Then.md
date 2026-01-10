@@ -30,6 +30,14 @@ In this sample below, if a cell contains "HELLO" or "Hello", the If condition wi
 If A.Cell="hello" 
 ```
 
+To force string comparison to be case sensitive you have to set true to the system variable $StrCompareCaseSensitive at the start of the script.
+
+```
+# then string comparison will be case sensitive
+$StrCompareCaseSensitive=true
+```
+
+
 For date, the function is defined like this:
 
 ```
