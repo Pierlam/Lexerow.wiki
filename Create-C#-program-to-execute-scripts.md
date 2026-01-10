@@ -57,7 +57,7 @@ It possible to get some information after the executino of a script:
 
 ```
 // load the script, compile it and then execute it
-Result result = core.LoadExecScript("script", scriptfile);
+Result result = core.LoadExecScript("script", "script.lxrw");
 
 //--display result insights
 Console.WriteLine("Total files: " + result.Insights.FileTotalCount);
