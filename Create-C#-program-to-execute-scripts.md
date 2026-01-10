@@ -66,6 +66,40 @@ Console.WriteLine("Total rows scanned: " + result.Insights.RowTotalCount);
 Console.WriteLine("Total IfCond Matched: " + result.Insights.IfCondMatchTotalCount);
 ```
 
+# Diagnostics
+
+It's possible to activate logs in the console or a text file.
+
+log level are:
+
+-Off, no log are sent.
+
+-Info,  Generally useful information to log. 
+
+-Debug,  Information that is diagnostically helpful to people more than just developers (IT, sysadmins, etc.).
+    
+-Trace, Only to "trace" the code and trying to find one part of a function specifically.
+
+```
+LexerowCore core = new LexerowCore();
+
+// set the log level to trace
+core.Diagnostics.SetLogLevelTrace();
+
+// display log to the console
+core.Diagnostics.LogToConsole(true);
+
+// logs are saved in text file, line by line
+core.Diagnostics.SaveLogTxt(".\\Logs\\logs.txt");
+
+// logs are saved formatted in csv file
+core.Diagnostics.SaveLogCsv(".\\Logs\\logs.csv");
+
+string scriptfile = ".\\Scripts\\test2026.lxrw";
+// load the script, compile it and then execute it
+Result result = core.LoadExecScript("script", scriptfile);
+```
+
 
 
 
