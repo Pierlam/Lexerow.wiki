@@ -120,6 +120,24 @@ End OnExcel
 ```
 
 ```
+# check if cell are blank, if cell are null, return true 
+OnExcel "data.xlsx"
+  ForEachRow
+    If A.Cell=blank Then A.Cell=0
+  Next
+End OnExcel
+```
+
+```
+# check if cell are null, (not blank)
+OnExcel "data.xlsx"
+  ForEachRow
+    If A.Cell=null Then A.Cell=0
+  Next
+End OnExcel
+```
+
+```
 # If condition more complex
 OnExcel "data.xlsx"
   ForEachRow
