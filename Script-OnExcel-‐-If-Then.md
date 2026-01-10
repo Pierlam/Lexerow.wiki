@@ -33,5 +33,46 @@ For date, the function is defined like this:
 Date(year, month, day)
 ```
 
+## If blank or null cell 
+
+In excel you can check special cases which are null and blank
+
+A null cell does not exists, the cell has no value and no formatting (color, border,...).
+
+If a cell does not exists, you can check it with null:
+If the is blank, the if will be false.
+
+```
+If A.Cell=null 
+```
+
+A blank cell is a cell which have no value but can have formatting like color, border,...
+If the cell is blank or null, the if will be true.
+
+```
+If A.Cell=blank
+```
+
+## Then 
+
+By default, you have one instruction in then to execute if the if condition is true.
+
+You can add many instructions in the then part if needed.
+
+```
+If A.Cell>10 Then
+  A.Cell=10
+  B.Cell=blank
+  C.Cell="y"
+End If
+```
+
+
+
+
+
+
+
+
 
 
