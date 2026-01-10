@@ -20,6 +20,29 @@ End OnExcel
 ```
 
 ```
+# start process data rows from row #3
+OnExcel "data.xlsx"
+  FirstRow 3
+  ForEachRow
+    If A.Cell <= 10 Then A.Cell=12
+  Next
+End OnExcel
+```
+
+
+```
+# define here the FirstRow value
+r=3
+OnExcel "data.xlsx"
+  FirstRow r
+  ForEachRow
+    If A.Cell <= 10 Then A.Cell=12
+  Next
+End OnExcel
+```
+
+
+```
 # check double value
 OnExcel "data.xlsx"
   ForEachRow
@@ -28,12 +51,29 @@ OnExcel "data.xlsx"
 End OnExcel
 ```
 
+```
+# work with negative values
+OnExcel "data.xlsx"
+  ForEachRow
+    If A.Cell< -7 Then A.Cell=-7
+  Next
+End OnExcel
+```
 
 ```
 # By default string comparison is case insensitive
 OnExcel "data.xlsx"
   ForEachRow
     If A.Cell="Hello" Then A.Cell="Bonjour"
+  Next
+End OnExcel
+```
+
+```
+# By default string comparison is case insensitive
+OnExcel "data.xlsx"
+  ForEachRow
+    If A.Cell <>"bye" Then A.Cell="chao"
   Next
 End OnExcel
 ```
@@ -79,4 +119,20 @@ OnExcel "data.xlsx"
 End OnExcel
 ```
 
+```
+# If condition more complex
+OnExcel "data.xlsx"
+  ForEachRow
+     If A.Cell >10 And B.Cell< 20 And C.Cell=17 Then A.Cell=137
+   Next
+End OnExcel
+```
 
+```
+# If condition more complex
+OnExcel "data.xlsx"
+  ForEachRow
+     If (A.Cell >10 And B.Cell< 20) Or C.Cell=17 Then A.Cell=137
+   Next
+End OnExcel
+```
