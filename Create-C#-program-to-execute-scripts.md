@@ -21,8 +21,11 @@ This is the smallest C# program you have to write.
 # How it works
 
 It works in 3 stages:
+
 1/ Load the script from the text file,
+
 2/ Compile the script, parse the content, build a program with instructions to execute,
+
 3/ Execute the program.
 
 
