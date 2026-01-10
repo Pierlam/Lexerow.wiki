@@ -13,6 +13,7 @@ If A.Cell>10 Then A.Cell=10
 ## If condition 
 
 It's possible to use these value types: string, int, double, date.
+If a cell contains a dateTime, the If condition will works fine.
 
 ```
 If A.Cell="hello" 
@@ -20,9 +21,11 @@ If A.Cell=12.34
 If A.Cell>Date(2025,12,25) 
 ```
 
+
 For string, by default the comparison is case insensitive.
 
 In this sample below, if a cell contains "HELLO" or "Hello", the If condition will be true.
+
 ```
 If A.Cell="hello" 
 ```
@@ -40,14 +43,14 @@ In excel you can check special cases which are null and blank
 A null cell does not exists, the cell has no value and no formatting (color, border,...).
 
 If a cell does not exists, you can check it with null:
-If the is blank, the if will be false.
+If the cell is blank, the if condition will return false.
 
 ```
 If A.Cell=null 
 ```
 
 A blank cell is a cell which have no value but can have formatting like color, border,...
-If the cell is blank or null, the if will be true.
+If the cell is blank or null, the if condition will return true.
 
 ```
 If A.Cell=blank
@@ -57,7 +60,7 @@ If A.Cell=blank
 
 By default, you have one instruction in then to execute if the if condition is true.
 
-You can add many instructions in the then part if needed.
+You can add many instructions in the then part if as needed.
 
 ```
 If A.Cell>10 Then
