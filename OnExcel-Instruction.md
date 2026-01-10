@@ -63,12 +63,14 @@ End OnExcel
 
 ## Select files
 
-The script has to process all excel files, you can do it easily by using the instruction SelectFiles.
+If the script has to process all excel files, you can do it easily by using the instruction SelectFiles.
 
 
 ```
+# select all excel files
 files= SelectFiles("*.xlsx")
 
+# process all datarows of all selected excel files
 OnExcel files
   ForEachRow
     If A.Cell>10 Then A.Cell=10
