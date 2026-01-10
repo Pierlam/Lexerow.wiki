@@ -1,5 +1,7 @@
 [Home](https://github.com/Pierlam/Lexerow/wiki)
 
-[OnExcel Instruction](https://github.com/Pierlam/Lexerow/wiki/OnExcel-Instruction)
+[Script OnExcel Instruction](https://github.com/Pierlam/Lexerow/wiki/OnExcel-Instruction)
 
-[Scripts samples](https://github.com/Pierlam/Lexerow/wiki/Script-samples)
+[Script OnExcel/If Then instruction](https://github.com/Pierlam/Lexerow/wiki/Script-OnExcel-%E2%80%90-If-Then)
+
+[Script Samples](https://github.com/Pierlam/Lexerow/wiki/Script-samples)
