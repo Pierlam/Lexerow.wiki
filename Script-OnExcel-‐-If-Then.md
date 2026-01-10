@@ -78,6 +78,10 @@ If A.Cell>10 Then
 End If
 ```
 
+If a cell value is set to blank, the value will be cleared, but the formatting will stay: color, border,...
+
+If a cell value is to null, the value will be cleared and also the formatting.
+
 # Complex If-Then instruction
 
 One if, many instruction in then part.
