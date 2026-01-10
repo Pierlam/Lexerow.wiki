@@ -2,7 +2,7 @@
 
 The instruction OnExcel let you process a datatable in an Excel sheet very easily.
 
-# Data table structure
+## Data table structure
 
 A data table is organized in two part: a header line and below are data rows.
 
@@ -19,7 +19,7 @@ A data table is organized in two part: a header line and below are data rows.
 
 In main cases, the header take place in one row: the first one.
 
-# How it works
+## Build the script
 
 First you define the Excel file you want to process.
 
@@ -49,6 +49,8 @@ If A.Cell > 10 Then A.Cell= 10
 
 The full script:
 
+Save it in a text file, form example: script.lxrw
+
 ```
 OnExcel "mydata.xlsx"
   ForEachRow
@@ -56,3 +58,21 @@ OnExcel "mydata.xlsx"
   Next
 End OnExcel
 ```
+
+# Now create the C# program
+
+Now let's open your Visual Studio or VSCode. First import the nuget Lexerow package in your solution or project.
+
+Create a program in C# and use it in this way:
+
+```
+// create the core engine
+LexerowCore core = new LexerowCore();
+
+// load and execute the script   
+core.LoadExecScript("MyScript", "script.lxrw");   
+```
+
+This is the smallest C# program you have to write.
+
+
