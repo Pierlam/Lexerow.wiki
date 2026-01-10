@@ -77,4 +77,45 @@ core.LoadExecScript("MyScript", "script.lxrw");
 
 This is the smallest C# program you have to write.
 
+# Improve the script
 
+## Select files
+
+The script has to process all excel files, you can do it easily by using the instruction SelectFiles.
+
+
+```
+files= SelectFiles("*.xlsx")
+
+OnExcel files
+  ForEachRow
+    If A.Cell>10 Then A.Cell=10
+  Next
+End OnExcel
+```
+
+## Modify the first data row 
+
+If you want to modify the first row of the datatable from row # 2 to another one, use the instruction FirstRow.
+
+```
+# datarow start at row#3
+OnExcel "data.xlsx"
+FirstRow 3
+  ForEachRow
+   If A.Cell <= 10 Then A.Cell=12
+  Next
+End OnExcel
+```
+
+```
+# define the FirstRow value using a variable
+r=3
+
+OnExcel "data.xlsx"
+  FirstRow r
+  ForEachRow
+    If A.Cell <= 10 Then A.Cell=12
+  Next
+End OnExcel
+```
