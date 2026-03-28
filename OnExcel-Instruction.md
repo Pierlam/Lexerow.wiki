@@ -85,7 +85,7 @@ If you want to modify the first row of the datatable from row # 2 to another one
 ```
 # datarow start at row#3
 OnExcel "data.xlsx"
-FirstRow 3
+  FirstRow 3
   ForEachRow
    If A.Cell <= 10 Then A.Cell=12
   Next
