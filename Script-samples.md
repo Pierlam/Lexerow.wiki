@@ -1,5 +1,8 @@
 Here are some samples of script.
 
+More samples can be found in tests:
+https://github.com/Pierlam/Lexerow/tree/main/2-Tests/Lexerow.Core.Tests/15-Scripts
+
 ```
 # basic case, check int value, set a new int value
 OnExcel "data.xlsx"
