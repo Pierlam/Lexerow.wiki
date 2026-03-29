@@ -181,10 +181,10 @@ End OnExcel
 
 ```
 # copy rows to another excel file, at it after the last row
-file=SelectFiles("copyRow1.xlsx")
+file=SelectFiles("data.xlsx")
 
 # create a result excel file to pu selected from the source excel file
-fileRes=CreateExcel("copyRowRes1.xlsx")
+fileRes=CreateExcel("result.xlsx")
 CopyHeader(file, fileRes)
 
 OnExcel file
