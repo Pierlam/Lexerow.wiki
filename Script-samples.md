@@ -178,3 +178,19 @@ OnExcel "data.xlsx"
   Next
 End OnExcel
 ```
+
+```
+# copy rows to another excel file, at it after the last row
+file=SelectFiles("copyRow1.xlsx")
+
+# create a result excel file to pu selected from the source excel file
+fileRes=CreateExcel("copyRowRes1.xlsx")
+CopyHeader(file, fileRes)
+
+OnExcel file
+  ForEachRow
+    # push the current row to the result excel file
+    If C.Cell >= 10 Then CopyRow(fileRes)
+  Next
+End OnExcel
+```
